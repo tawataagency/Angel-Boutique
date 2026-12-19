@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#f6efe8"/>
+  <ellipse cx="200" cy="340" rx="112" ry="12" fill="#e5d7c9" opacity="0.55"/>
+  <!-- Slim Turtleneck Knit Sweater -->
+  <path d="M162 66 H238 V102 Q278 106 306 124 L344 268 L302 280 L276 178 V318 Q200 328 124 318 V178 L98 280 L56 268 L94 124 Q122 106 162 102 Z" fill="#8f6758" stroke="#68463a" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Turtleneck Fold -->
+  <rect x="160" y="64" width="80" height="36" rx="8" fill="#845d4e" stroke="#68463a" stroke-width="2.2"/>
+  <path d="M174 68 V96 M187 68 V96 M200 68 V96 M213 68 V96 M226 68 V96" stroke="#a67f70" stroke-width="1.8"/>
+  <!-- Ribbed Hem & Cuffs -->
+  <rect x="124" y="294" width="152" height="24" rx="4" fill="#815a4c" stroke="#68463a" stroke-width="2"/>
+  <path d="M142 296 V316 M160 296 V316 M178 296 V316 M196 296 V316 M214 296 V316 M232 296 V316 M250 296 V316 M268 296 V316" stroke="#a67f70" stroke-width="1.6"/>
+  <path d="M62 252 L103 263 M338 252 L297 263" stroke="#68463a" stroke-width="2"/>
+  <!-- Subtle vertical knit ribs -->
+  <path d="M150 130 V286 M175 124 V286 M200 120 V286 M225 124 V286 M250 130 V286" stroke="#a17969" stroke-width="1.4" opacity="0.55"/>
+</svg>

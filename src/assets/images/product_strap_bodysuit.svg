@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#f6efe8"/>
+  <ellipse cx="200" cy="348" rx="82" ry="10" fill="#e5d7c9" opacity="0.55"/>
+  <!-- Fitted Ribbed Strap Bodysuit -->
+  <path d="M148 76 L158 76 L160 124 Q200 138 240 124 L242 76 L252 76 L258 134 Q270 198 254 256 Q216 276 208 332 H192 Q184 276 146 256 Q130 198 142 134 Z" fill="#2c2421" stroke="#181311" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Vertical Fine Rib Lines -->
+  <path d="M168 132 V264 M184 136 V288 M200 138 V324 M216 136 V288 M232 132 V264" stroke="#473b36" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Neckline & Leg Seam Highlights -->
+  <path d="M158 124 Q200 138 240 124" stroke="#5a4b45" stroke-width="2.2"/>
+  <path d="M146 256 Q184 276 192 332 M254 256 Q216 276 208 332" stroke="#5a4b45" stroke-width="1.8"/>
+</svg>

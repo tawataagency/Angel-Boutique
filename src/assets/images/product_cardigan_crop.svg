@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#f6efe8"/>
+  <ellipse cx="200" cy="328" rx="108" ry="11" fill="#e5d7c9" opacity="0.55"/>
+  <!-- Cropped Buttoned Knit Cardigan -->
+  <path d="M142 94 L94 118 L60 250 L98 262 L124 166 V278 Q200 288 276 278 V166 L302 262 L340 250 L306 118 L258 94 Q230 132 200 156 Q170 132 142 94 Z" fill="#e3cbbd" stroke="#b69583" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- V-neck Trim & Placket -->
+  <path d="M142 94 L200 162 L258 94" stroke="#9e7d6b" stroke-width="3" fill="none"/>
+  <line x1="200" y1="162" x2="200" y2="282" stroke="#9e7d6b" stroke-width="3"/>
+  <!-- Ribbed Bottom Waistband -->
+  <rect x="124" y="256" width="152" height="22" rx="4" fill="#d9bdae" stroke="#b69583" stroke-width="2"/>
+  <path d="M142 258 V276 M160 258 V276 M178 258 V276 M222 258 V276 M240 258 V276 M258 258 V276" stroke="#fff4ee" stroke-width="1.5" opacity="0.7"/>
+  <!-- Buttons -->
+  <circle cx="200" cy="184" r="5" fill="#704a3b"/>
+  <circle cx="200" cy="212" r="5" fill="#704a3b"/>
+  <circle cx="200" cy="240" r="5" fill="#704a3b"/>
+  <circle cx="200" cy="267" r="5" fill="#704a3b"/>
+  <!-- Ribbed Cuffs -->
+  <path d="M64 236 L102 248 M336 236 L298 248" stroke="#9e7d6b" stroke-width="2.4"/>
+  <!-- Soft diagonal knit diamond hint -->
+  <path d="M150 160 L166 184 L150 208 L134 184 Z M250 160 L266 184 L250 208 L234 184 Z" stroke="#fff4ee" stroke-width="1.6" opacity="0.75"/>
+</svg>
